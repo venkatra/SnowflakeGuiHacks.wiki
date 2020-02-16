@@ -71,7 +71,8 @@ For now, I did a manual edit to set the rows into a JSON array.
 ![](https://github.com/venkatra/SnowflakeGuiHacks/blob/master/images/data_grants_to_roles.png)
 
 #### Graphing
-This being a prototype, I've used the default settings and configuration of Dagre-D3 to layout the graph. You can view a [demo](roles.html).
+This being a prototype, I've used the default settings and configuration of Dagre-D3 to layout the graph. 
+The code is available at: [Github: SnowflakeGuiHacks](https://github.com/venkatra/SnowflakeGuiHacks/blob/master).
 
 ![](https://github.com/venkatra/SnowflakeGuiHacks/blob/master/images/roles_hierarchy_with_privileges.png)
 
