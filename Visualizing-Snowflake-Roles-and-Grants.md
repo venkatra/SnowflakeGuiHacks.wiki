@@ -77,7 +77,7 @@ The code is available at: [Github: SnowflakeGuiHacks](https://github.com/venkatr
 ![](https://github.com/venkatra/SnowflakeGuiHacks/blob/master/images/roles_hierarchy_with_privileges.png)
 
 The prototype achieves the following
- - Lays out the roles and thier hieararchy in a tree
+ - Lays out the roles and thier hierararchy in a tree
  - The privileges are mapped as edges, so you can see how the role is connected to an object (warehouse, databases, schema)
  - The ownership privilege was filtered out; as it caused too much noise in the graph.
  - The objects are also grouped into a bounding box.
