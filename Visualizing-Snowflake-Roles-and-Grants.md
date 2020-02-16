@@ -44,8 +44,6 @@ There is a natural hierarchy-ness in the data, a quick way of understanding is p
 
 I am not a UI/UX expert; but the way i would prefer the graph network to display is to clearly lay out the roles, objects as nodes and the privilege to those objects as lineage. After working my ways through Sanskey diagrams ,Chord diagrams i finally landed on the [Dagre](https://github.com/dagrejs/dagre-d3/wiki) form.
 
-[Demo](https://github.com/venkatra/SnowflakeGuiHacks/blob/master/roles.html)
-
 #### Scenario
 In the below scenario we have a single Snowflake account, with mutiple environment configuration. Each environment ,ex: DEV, SBX, PRD, is prefixed in the name of the 
 objects ex: role DEV_DBA, database SBX_RAW.
